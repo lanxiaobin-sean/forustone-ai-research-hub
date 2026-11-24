@@ -1,0 +1,368 @@
+/* For U Stone AI Research Hub v0.3.8
+   All styles are isolated to .fsh-v035 to avoid Elementor/theme conflicts.
+*/
+
+html body .fsh-v035,
+html body .elementor .fsh-v035 {
+    --fsh-ink: #172b3d;
+    --fsh-navy: #173b52;
+    --fsh-navy-hover: #102d41;
+    --fsh-muted: #65727e;
+    --fsh-border: #dce4ea;
+    --fsh-soft: #f5f8fa;
+    --fsh-success: #286044;
+
+    display: block !important;
+    position: relative !important;
+    isolation: isolate !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 20px 0 !important;
+    padding: 25px !important;
+    border: 1px solid var(--fsh-border) !important;
+    border-radius: 16px !important;
+    background: #fff !important;
+    color: var(--fsh-ink) !important;
+    box-shadow: 0 8px 24px rgba(18, 43, 61, .06) !important;
+    font-family: inherit !important;
+    font-size: 15px !important;
+    font-style: normal !important;
+    font-weight: 400 !important;
+    line-height: 1.6 !important;
+    letter-spacing: normal !important;
+    text-align: left !important;
+    text-transform: none !important;
+    overflow: visible !important;
+}
+
+html body .fsh-v035,
+html body .fsh-v035 *,
+html body .fsh-v035 *::before,
+html body .fsh-v035 *::after {
+    box-sizing: border-box !important;
+}
+
+html body .fsh-v035 .fsh-v035__header {
+    display: block !important;
+    margin: 0 0 22px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+}
+
+html body .fsh-v035 .fsh-v035__eyebrow {
+    display: block !important;
+    margin: 0 0 7px !important;
+    padding: 0 !important;
+    color: #5a788c !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+    letter-spacing: 1.5px !important;
+    text-transform: uppercase !important;
+}
+
+html body .fsh-v035 .fsh-v035__title {
+    display: block !important;
+    margin: 0 0 8px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    color: var(--fsh-ink) !important;
+    font-size: 25px !important;
+    font-weight: 700 !important;
+    line-height: 1.25 !important;
+    letter-spacing: normal !important;
+    text-align: left !important;
+    text-decoration: none !important;
+    text-transform: none !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+}
+
+html body .fsh-v035 .fsh-v035__intro {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: var(--fsh-muted) !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.65 !important;
+    white-space: normal !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+}
+
+html body .fsh-v035 .fsh-v035__section-label {
+    display: flex !important;
+    align-items: center !important;
+    gap: 9px !important;
+    margin: 0 0 11px !important;
+    padding: 0 !important;
+    color: #7890a0 !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+}
+
+html body .fsh-v035 .fsh-v035__section-label span {
+    color: var(--fsh-ink) !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    letter-spacing: normal !important;
+    text-transform: none !important;
+}
+
+html body .fsh-v035 .fsh-v035__tasks {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 0 22px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+}
+
+html body .fsh-v035 .fsh-v035__platforms {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+}
+
+html body .fsh-v035 button.fsh-v035__task,
+html body .fsh-v035 button.fsh-v035__platform,
+html body .fsh-v035 button.fsh-v035__copy {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    float: none !important;
+    position: relative !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    min-height: 62px !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 11px 8px !important;
+    border: 1px solid var(--fsh-border) !important;
+    border-radius: 10px !important;
+    background: var(--fsh-soft) !important;
+    color: var(--fsh-navy) !important;
+    box-shadow: none !important;
+    font-family: inherit !important;
+    font-size: 13px !important;
+    font-style: normal !important;
+    font-weight: 600 !important;
+    line-height: 1.35 !important;
+    letter-spacing: normal !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    text-transform: none !important;
+    white-space: normal !important;
+    overflow: visible !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+    cursor: pointer !important;
+    transform: none !important;
+    transition: background-color .18s ease, border-color .18s ease, color .18s ease !important;
+}
+
+html body .fsh-v035 button.fsh-v035__task[aria-pressed="true"],
+html body .fsh-v035 button.fsh-v035__task[aria-pressed="true"]:hover,
+html body .fsh-v035 button.fsh-v035__task[aria-pressed="true"]:focus {
+    border-color: var(--fsh-navy) !important;
+    background: var(--fsh-navy) !important;
+    color: #fff !important;
+}
+
+html body .fsh-v035 button.fsh-v035__task:hover,
+html body .fsh-v035 button.fsh-v035__platform:hover,
+html body .fsh-v035 button.fsh-v035__task:active,
+html body .fsh-v035 button.fsh-v035__platform:active,
+html body .fsh-v035 button.fsh-v035__task:focus,
+html body .fsh-v035 button.fsh-v035__platform:focus {
+    border-color: var(--fsh-navy) !important;
+    background: var(--fsh-navy) !important;
+    color: #fff !important;
+    box-shadow: none !important;
+}
+
+html body .fsh-v035 .fsh-v035__task-title,
+html body .fsh-v035 .fsh-v035__platform-name {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: inherit !important;
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    line-height: inherit !important;
+    text-align: center !important;
+    white-space: normal !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+}
+
+html body .fsh-v035 .fsh-v035__task-desc,
+html body .fsh-v035 .fsh-v035__platform-action {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: var(--fsh-muted) !important;
+    font-size: 10px !important;
+    font-weight: 500 !important;
+    line-height: 1.35 !important;
+    text-align: center !important;
+    white-space: normal !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+}
+
+html body .fsh-v035 button.fsh-v035__task[aria-pressed="true"] .fsh-v035__task-desc,
+html body .fsh-v035 button.fsh-v035__task:hover .fsh-v035__task-desc,
+html body .fsh-v035 button.fsh-v035__platform:hover .fsh-v035__platform-action {
+    color: rgba(255,255,255,.82) !important;
+}
+
+html body .fsh-v035 .fsh-v035__footer {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 9px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+html body .fsh-v035 button.fsh-v035__copy {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    width: auto !important;
+    min-width: 175px !important;
+    min-height: 44px !important;
+    padding: 11px 18px !important;
+    border-color: var(--fsh-navy) !important;
+    background: var(--fsh-navy) !important;
+    color: #fff !important;
+}
+
+html body .fsh-v035 button.fsh-v035__copy:hover,
+html body .fsh-v035 button.fsh-v035__copy:focus {
+    border-color: var(--fsh-navy-hover) !important;
+    background: var(--fsh-navy-hover) !important;
+    color: #fff !important;
+}
+
+html body .fsh-v035 .fsh-v035__status {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 18px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: var(--fsh-success) !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.55 !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+}
+
+html body .fsh-v035 .fsh-v035__status[data-state="warning"] {
+    color: #8a5a13 !important;
+}
+
+html body .fsh-v035 .fsh-v035__status[data-state="error"] {
+    color: #a52b2b !important;
+}
+
+html body .fsh-v035 button.fsh-v035__task:focus-visible,
+html body .fsh-v035 button.fsh-v035__platform:focus-visible,
+html body .fsh-v035 button.fsh-v035__copy:focus-visible {
+    outline: 3px solid #8bb9d4 !important;
+    outline-offset: 2px !important;
+}
+
+
+
+/* v0.3.8 responsive layout and stable word wrapping */
+html body .fsh-v035 .fsh-v035__task-title,
+html body .fsh-v035 .fsh-v035__platform-name {
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+}
+
+html body .fsh-v035 .fsh-v035__task-desc,
+html body .fsh-v035 .fsh-v035__platform-action {
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    hyphens: none !important;
+}
+
+@media screen and (max-width: 767px) {
+    html body .fsh-v035 .fsh-v035__tasks {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 8px !important;
+    }
+
+    html body .fsh-v035 .fsh-v035__platforms {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 9px !important;
+    }
+
+    html body .fsh-v035 button.fsh-v035__task,
+    html body .fsh-v035 button.fsh-v035__platform {
+        min-width: 0 !important;
+        min-height: 58px !important;
+        padding: 12px 10px !important;
+    }
+
+    html body .fsh-v035 .fsh-v035__task-title,
+    html body .fsh-v035 .fsh-v035__platform-name {
+        white-space: normal !important;
+        overflow-wrap: normal !important;
+        word-break: normal !important;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    html body .fsh-v035 {
+        padding: 15px !important;
+    }
+
+    html body .fsh-v035 .fsh-v035__title {
+        font-size: 22px !important;
+    }
+
+    html body .fsh-v035 .fsh-v035__platforms {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+}
