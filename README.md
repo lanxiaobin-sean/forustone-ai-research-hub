@@ -4,7 +4,7 @@
 
 Turn a published WordPress article into a research prompt. Readers can check claims, compare options, or prepare questions to ask a supplier.
 
-[Download the v0.3.9 WordPress ZIP](https://github.com/lanxiaobin-sean/forustone-ai-research-hub/releases/download/v0.3.9/forustone-ai-research-hub-v0.3.9.zip) · [Release notes](https://github.com/lanxiaobin-sean/forustone-ai-research-hub/releases/tag/v0.3.9)
+[Download the v0.3.10 WordPress ZIP](https://github.com/lanxiaobin-sean/forustone-ai-research-hub/releases/download/v0.3.10/forustone-ai-research-hub-v0.3.10.zip) · [Release notes](https://github.com/lanxiaobin-sean/forustone-ai-research-hub/releases/tag/v0.3.10)
 
 ## Install it on WordPress
 
@@ -36,7 +36,7 @@ If an older ZIP was installed under a versioned directory, deactivate that copy 
 
 ![The plugin on a WordPress test article showing the research tasks and AI platform buttons](docs/images/research-hub-wordpress-demo.webp)
 
-ChatGPT and Claude attempt to prefill the prompt when the encoded URL fits within 2,000 characters. Longer prompts and the four other destinations (Google AI, Perplexity, DeepSeek, and Grok) use copy and paste.
+ChatGPT and Claude attempt to prefill the prompt when the encoded URL fits within 2,000 characters. For longer prompts, the plugin copies the full prompt and opens the platform. In ChatGPT, **Copy, open & paste** tells you what to do when the input field is empty. Google AI, Perplexity, DeepSeek, and Grok use copy and paste.
 
 ## Quick fixes
 

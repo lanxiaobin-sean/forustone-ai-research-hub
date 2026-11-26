@@ -85,6 +85,7 @@
             '--- END ARTICLE MATERIAL ---',
             '',
             'Open and review the full original article at its URL before forming conclusions. If it is inaccessible, explain that limitation and identify findings based only on the excerpt or other sources.',
+            'Cite the original article URL when using information from the article or excerpt. Cite independent sources separately, with links to the pages you used.',
             'Assess supplier or product claims only where the article provides evidence. Distinguish first-party statements from independently verified facts.',
             'Write a concise report for international B2B buyers with key findings, technical or commercial analysis, buyer implications and supplier questions.',
             'Never fabricate data, standards, certifications, test results, quotations, prices or references.'

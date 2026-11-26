@@ -2,7 +2,7 @@
 /**
  * Plugin Name: For U Stone AI Research Hub
  * Description: Lightweight, no-API AI research launcher for WordPress articles.
- * Version: 0.3.9
+ * Version: 0.3.10
  * Requires at least: 5.7
  * Requires PHP: 7.4
  * License: GPL-2.0-or-later
@@ -155,14 +155,14 @@ function fsh_ai_hub_v039_shortcode($atts = array(), $content = null) {
         'forustone-ai-research-hub-v037',
         $plugin_url . 'assets/hub-v037.css',
         array(),
-        file_exists($css_file) ? (string) filemtime($css_file) : '0.3.9'
+        file_exists($css_file) ? (string) filemtime($css_file) : '0.3.10'
     );
 
     wp_enqueue_script(
         'forustone-ai-research-hub-v037',
         $plugin_url . 'assets/hub-v037.js',
         array(),
-        file_exists($js_file) ? (string) filemtime($js_file) : '0.3.9',
+        file_exists($js_file) ? (string) filemtime($js_file) : '0.3.10',
         true
     );
 
@@ -246,7 +246,7 @@ function fsh_ai_hub_v039_shortcode($atts = array(), $content = null) {
         <div class="fsh-v035__platforms" role="group" aria-label="AI platforms">
             <button type="button" class="fsh-v035__platform" data-platform="chatgpt">
                 <span class="fsh-v035__platform-name">ChatGPT</span>
-                <span class="fsh-v035__platform-action">Open with prompt</span>
+                <span class="fsh-v035__platform-action">Copy, open &amp; paste</span>
             </button>
             <button type="button" class="fsh-v035__platform" data-platform="gemini">
                 <span class="fsh-v035__platform-name">Google AI</span>
